@@ -101,6 +101,12 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="border-t border-gray-800 mt-8 pt-8 text-center text-sm text-gray-400">
           <p>Copyright © {new Date().getFullYear()} <Link to="/" className="hover:text-primary-500 transition-colors">Auto Online</Link> | Alle Rechte Vorbehalten</p>
+          <p className="mt-2">
+            Ein Produkt von{' '}
+            <a href="https://imranhussain.de" target="_blank" rel="noopener noreferrer" className="hover:text-primary-500 transition-colors underline">
+              Imran Hussain
+            </a>
+          </p>
         </div>
       </div>
     </footer>
